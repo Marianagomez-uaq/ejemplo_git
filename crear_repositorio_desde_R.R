@@ -5,4 +5,6 @@ boxplot(x)
 dev.off()
 
 
-usethis::use_git()
+usethis::use_git() # Esto sube el repositorio a github, solo se corre una vez por repositorio
+
+y <- "hola"
